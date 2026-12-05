@@ -1,0 +1,102 @@
+.chart {
+  --electricity: #0a0a0a;
+  --water: #5a5a5a;
+  --heating: #7a7a00;
+
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 0;
+  height: 100%;
+}
+
+.yAxis {
+  position: relative;
+}
+
+.yAxis span {
+  position: absolute;
+  right: 8px;
+  transform: translateY(-50%);
+  color: var(--text-subtle);
+  font: var(--text-caption);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.plot {
+  position: relative;
+  min-height: 0;
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.gridLine {
+  stroke: var(--hair);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.line {
+  fill: none;
+  stroke-width: 2.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.electricity.line {
+  stroke: var(--electricity);
+  stroke-width: 3.25;
+}
+
+.water.line {
+  stroke: var(--water);
+}
+
+.heating.line {
+  stroke: var(--heating);
+}
+
+.dot {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border: 2.5px solid var(--paper);
+  border-radius: 50%;
+  background: var(--ink);
+  box-shadow: 0 2px 6px rgb(10 10 10 / 0.25);
+  transform: translate(-50%, -50%);
+  will-change: left, top;
+}
+
+.dot.electricity {
+  background: var(--electricity);
+}
+
+.dot.water {
+  background: var(--water);
+}
+
+.dot.heating {
+  background: var(--heating);
+}
+
+.xAxis {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  padding-top: 8px;
+  text-align: center;
+}
+
+.xAxis span {
+  color: var(--text-muted);
+  font: var(--text-caption);
+}

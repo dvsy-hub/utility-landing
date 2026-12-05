@@ -1,0 +1,231 @@
+.card {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  justify-items: center;
+  width: min(480px, 100%);
+  padding: 30px 36px 34px;
+  border: 1px solid var(--hair);
+  border-radius: 30px;
+  background: rgb(255 255 255 / 0.96);
+  text-align: center;
+  box-shadow: var(--shadow-lift);
+  will-change: transform, opacity;
+}
+
+.orbit {
+  position: relative;
+  grid-area: 1 / 1;
+  width: 140px;
+  height: 140px;
+  border: 1px solid var(--hair);
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 0 14px rgb(10 10 10 / 0.025),
+    0 0 0 16px rgb(10 10 10 / 0.025);
+  will-change: transform;
+}
+
+.orbit::before,
+.orbit::after {
+  content: '';
+  position: absolute;
+  inset: 18px;
+  border: 1px dashed var(--hair-strong);
+  border-radius: 50%;
+}
+
+.orbit::after {
+  inset: 36px;
+  border-style: solid;
+  border-color: var(--hair);
+}
+
+.orbitDot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.dotA {
+  top: 12px;
+  right: 22px;
+}
+
+.dotB {
+  left: 14px;
+  bottom: 24px;
+  background: var(--acid);
+  border: 1px solid var(--ink);
+}
+
+.symbol {
+  grid-area: 1 / 1;
+  align-self: center;
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  margin-block: 35px;
+  border-radius: 23px;
+  background: var(--ink);
+  color: var(--acid);
+  box-shadow: 0 16px 30px rgb(10 10 10 / 0.28);
+  transform: rotate(-9deg);
+  will-change: transform;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 26px;
+  color: var(--text-muted);
+  font: var(--text-caption);
+}
+
+.eyebrow i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--acid);
+  border: 1px solid var(--ink);
+}
+
+.title {
+  margin-top: 10px;
+  font: var(--text-heading);
+  text-wrap: balance;
+}
+
+.title em {
+  color: var(--acid-ink);
+  font-style: normal;
+}
+
+.text {
+  max-width: 34ch;
+  margin-top: 12px;
+  color: var(--text-muted);
+  font: var(--text-body);
+}
+
+.cta {
+  margin-top: 24px;
+  will-change: transform;
+}
+
+.chip {
+  position: absolute;
+  z-index: 1;
+  padding: 9px 16px;
+  border: 1px solid var(--hair);
+  border-radius: 99px;
+  background: var(--paper);
+  box-shadow: 0 10px 28px rgb(10 10 10 / 0.08);
+  color: var(--text);
+  font: var(--text-secondary-medium);
+  white-space: nowrap;
+  will-change: transform, opacity;
+}
+
+.chip1 {
+  top: 16%;
+  left: 22%;
+}
+.chip2 {
+  top: 28%;
+  right: 18%;
+}
+.chip3 {
+  bottom: 30%;
+  left: 16%;
+}
+.chip4 {
+  bottom: 16%;
+  right: 24%;
+}
+.chip5 {
+  top: 56%;
+  right: 10%;
+  background: var(--acid);
+}
+.chip6 {
+  top: 10%;
+  right: 34%;
+}
+
+@media (max-width: 700px) {
+  .card {
+    padding: 22px 22px 26px;
+    border-radius: 24px;
+  }
+  .orbit {
+    width: 108px;
+    height: 108px;
+  }
+  .symbol {
+    width: 56px;
+    height: 56px;
+    margin-block: 26px;
+    border-radius: 18px;
+  }
+  .eyebrow {
+    margin-top: 18px;
+  }
+  .cta {
+    margin-top: 18px;
+  }
+  .chip {
+    padding: 7px 12px;
+    font: var(--text-caption);
+  }
+  .chip1 {
+    top: 8%;
+    left: 6%;
+  }
+  .chip2 {
+    top: 16%;
+    right: 6%;
+  }
+  .chip3 {
+    bottom: 12%;
+    left: 5%;
+  }
+  .chip4 {
+    bottom: 5%;
+    right: 12%;
+  }
+  .chip5 {
+    top: 62%;
+    right: 4%;
+  }
+  .chip6 {
+    top: 4%;
+    right: 34%;
+  }
+}
+
+@media (max-height: 760px) {
+  .card {
+    padding-block: 20px 24px;
+  }
+  .orbit {
+    width: 112px;
+    height: 112px;
+  }
+  .symbol {
+    margin-block: 21px;
+  }
+  .eyebrow {
+    margin-top: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chip {
+    display: none;
+  }
+}

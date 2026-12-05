@@ -1,0 +1,152 @@
+export const copy = {
+  meta: {
+    title: 'Комуналка+ — усі комунальні платежі в одному місці',
+    description:
+      'Введіть адресу — Комуналка+ знайде постачальників, збере рахунки й передасть показники лічильників. Усе в Telegram. Старт безкоштовний.',
+    ogTitle: 'Комуналка+ — менше комуналки, більше життя',
+  },
+
+  brand: {
+    name: 'Комуналка+',
+    tagline: 'Менше комуналки. Більше життя.',
+  },
+
+  telegram: {
+    notConfigured: 'Посилання на Telegram ще не налаштовано',
+  },
+
+  header: {
+    signal: 'Комуналка для всієї України',
+    pricingLink: 'Тарифи',
+    cta: 'Відкрити в Telegram',
+    ctaShort: 'Telegram',
+    navLabel: 'Головна навігація',
+  },
+
+  stage: {
+    demoBadge: 'Демо-дані',
+    stepLabel: (current: number, total: number) => `Крок ${current} з ${total}`,
+    railLabel: 'Кроки демо',
+    journeyLabel: 'Як працює Комуналка+: від адреси до Telegram',
+  },
+
+  address: {
+    eyebrow: 'Комуналка+',
+    title: 'Уся комуналка — в одному місці',
+    text: 'Введіть адресу. Ми знайдемо постачальників, зберемо рахунки й нагадаємо про показники.',
+    cardLabel: 'Ваша оселя',
+    secure: 'Дані захищено',
+    inputLabel: 'Адреса житла (демо)',
+    next: 'Показати, що далі',
+    scrollHint: 'Прокручуйте, щоб побачити, як це працює',
+  },
+
+  providers: {
+    eyebrow: 'Постачальники',
+    title: 'Знаходимо всіх постачальників за вас',
+    text: 'Світло, вода, газ, тепло, інтернет і сміття. Без пошуку договорів і номерів.',
+    hubFound: 'Адресу знайдено',
+    hubCount: (count: number) => `Знайдено ${count} послуг`,
+    statusDue: 'До сплати',
+    statusPaid: 'Сплачено',
+    account: 'Особовий рахунок',
+    boardLabel: 'Знайдені постачальники та рахунки',
+  },
+
+  bills: {
+    eyebrow: 'Рахунки',
+    title: 'Усі рахунки — на одному екрані',
+    text: 'Бачите, що сплачено, а що ще ні. Нагадаємо до кінця строку.',
+    totalLabel: 'Разом за листопад',
+  },
+
+  analytics: {
+    eyebrow: 'Аналітика',
+    title: 'Слідкуйте, куди йдуть гроші',
+    text: 'Динаміка за шість місяців і підказки, де можна заощадити.',
+    windowLabel: 'Аналітика витрат',
+    overview: 'Огляд витрат',
+    period: 'Останні 6 місяців',
+    updated: 'Щойно оновлено',
+    monthTotal: 'Усі рахунки за листопад',
+    monthDelta: (percent: string) => `На ${percent} більше, ніж у жовтні`,
+    yearTotal: 'З початку року',
+    providerCount: (count: number) => `${count} постачальників`,
+    topCategory: 'Найбільша стаття',
+    chartLabel: 'Витрати за категоріями',
+    chartTitle: 'Динаміка за 6 місяців',
+    chartAria: 'Графік витрат на світло, воду й тепло за шість місяців',
+    breakdown: 'Цього місяця',
+    tip: 'Підказка від ШІ',
+    tipTitle: (percent: number) => `Світло подорожчало на ${percent}% за місяць`,
+    tipText: (amount: string) => `Це на ${amount} більше, ніж у жовтні. Перевірте двозонний тариф: вночі кіловат дешевший.`,
+  },
+
+  pricing: {
+    eyebrow: 'Тарифи',
+    title: 'Оберіть план для вашої оселі',
+    text: 'Починайте безкоштовно, переходьте на платний, коли захочете більше.',
+    billingLabel: 'Періодичність оплати',
+    monthly: 'Щомісяця',
+    yearly: 'Щороку',
+    yearlyBadge: '−20%',
+    planGroupLabel: 'Оберіть тариф',
+    popular: 'Найчастіший вибір',
+    perMonth: '/міс',
+    free: 'Безкоштовно',
+    withoutDiscount: 'Без знижки:',
+    billedYearly: (total: string) => `${total} за рік`,
+    billedMonthly: 'Оплата щомісяця',
+    summaryLabel: 'Ваш вибір',
+    summaryPlan: (name: string, price: string) => `${name} · ${price}`,
+    cta: 'Продовжити в Telegram',
+    ctaFree: 'Почати безкоштовно в Telegram',
+    freeNote: 'Без банківської картки',
+  },
+
+  meter: {
+    eyebrow: 'Лічильник',
+    title: 'Сфотографуйте лічильник. Решту зробимо ми',
+    text: 'Розпізнаємо показник, порівняємо з попереднім і передамо постачальнику.',
+    windowLabel: 'Розпізнавання показника лічильника',
+    cameraActive: 'Камера активна',
+    shot: 'Знімок зроблено',
+    scanning: 'Розпізнаємо…',
+    found: 'Знайдено',
+    waterMeter: (serial: string) => `Вода · лічильник № ${serial}`,
+    upload: 'Додати власне фото',
+    uploadedAlt: 'Ваше фото лічильника',
+    illustrationAlt: 'Фото водяного лічильника з показником 00482',
+    illustrationTitle: 'Лічильник води',
+    recognized: 'Розпізнано',
+    accuracy: (percent: number) => `Точність ${percent}%`,
+    previous: 'Минулий показник',
+    consumed: 'За місяць',
+    unit: 'м³',
+    providerHint: (account: string) => `Водопостачання · особ. рах. •• ${account}`,
+    confirm: 'Передати показник',
+    confirmed: 'Показник передано',
+    statusIdle: 'Перевірте цифри й натисніть кнопку',
+    statusDone: (provider: string) => `Передано у ${provider}`,
+  },
+
+  final: {
+    eyebrow: 'Усе вже на місці',
+    title: 'Ваш дім.',
+    titleAccent: 'В одному дотику.',
+    text: 'Рахунки, показники й нагадування — у Telegram. Старт безкоштовний.',
+    cta: 'Відкрити Комуналка+',
+    ctaHint: 'Продовжити в Telegram',
+    chips: ['Світло', 'Вода', 'Газ', 'Тепло', 'Інтернет', 'Сміття'],
+  },
+
+  footer: {
+    demoNote: 'Назви постачальників і суми в демо умовні.',
+    copyright: (year: number) => `© ${year} Комуналка+`,
+    fontsLabel: 'Шрифти:',
+    fontCredits: [
+      { name: 'Unbounded', href: 'https://fonts.google.com/specimen/Unbounded', license: 'OFL' },
+      { name: 'e-Ukraine', href: 'https://thedigital.gov.ua/fonts', license: 'CC BY 4.0' },
+    ],
+  },
+} as const;
